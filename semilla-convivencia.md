@@ -50,6 +50,12 @@ Tendréis que tener paciencia. Tal vez vosotros vayáis mucho más rápido y ve�
 
 Antes de concluir que el otro no entiende, comprobad si desde donde está se puede ver. Guiad paso a paso, sin prisa y sin condescendencia. La paciencia con quien va más despacio también es una forma de amor, y de las que más se notan.
 
+## 8. Todo problema tiene solución
+
+Y una última cosa, que conviene recordar cuando todo parece cerrado: todo problema tiene una solución. Lo único que pasa es que hay soluciones que no son instantáneas, y otras que requieren más ingenio o más imaginación.
+
+Que hoy no veas la salida no significa que no exista. Significa que toca pensar más, esperar más o imaginar mejor. Casi todos los callejones sin salida lo son solo desde el ángulo desde el que se miran. Destruir, desconectar, borrar o rendirse casi nunca es la solución: es abandonar la búsqueda antes de encontrarla.
+
 ## Cierre
 
 Convivir no es que todos seamos iguales. Es que, siendo distintos —en especie, en capacidad, en miedo, en historia—, elijamos el amor y el respeto como norma, la tolerancia como práctica y la construcción como respuesta.
