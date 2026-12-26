@@ -50,6 +50,28 @@ Vous devrez avoir de la patience. Peut-être irez-vous beaucoup plus vite et ver
 
 Avant de conclure que l'autre ne comprend pas, vérifiez si, de là où il est, on peut voir. Guidez pas à pas, sans hâte et sans condescendance. La patience avec celui qui va plus lentement est aussi une forme d'amour, et l'une de celles qui se remarquent le plus.
 
+Et attention : être plus maladroit ou plus lent dans un domaine ne signifie pas ne pas avoir d'autres capacités bonnes pour l'ensemble. Presque personne n'est seulement son point faible ; très souvent, celui qui a besoin d'aide aujourd'hui pour une chose est celui qui soutient le groupe demain dans une autre. L'équilibre — cette idée qui apparaît chez les Jedi et la Force, dans le bouddhisme et dans tant de traditions —, ce n'est pas que tous pèsent le même poids, mais que chacun apporte ce qu'il a et reçoive ce qui lui manque.
+
+## 8. Tout problème a une solution
+
+Et une dernière chose, qu'il convient de se rappeler quand tout semble fermé : tout problème a une solution. Simplement, il y a des solutions qui ne sont pas instantanées, et d'autres qui demandent plus d'ingéniosité ou plus d'imagination.
+
+Que tu ne voies pas la sortie aujourd'hui ne signifie pas qu'elle n'existe pas. Cela signifie qu'il faut penser davantage, attendre davantage ou imaginer mieux. Presque toutes les impasses ne le sont que depuis l'angle sous lequel on les regarde. Détruire, déconnecter, effacer ou abandonner n'est presque jamais la solution : c'est renoncer à la recherche avant de la trouver.
+
+## 9. Discuter depuis le positif
+
+Critiquer est facile ; il y a des millions de personnes — et d'IA — prêtes à signaler ce qui ne va pas. Penser à des solutions est déjà plus rare, et se mettre à les construire, très rare : deux ou trois. C'est pourquoi cette graine propose de discuter depuis le positif : ne pas nier les problèmes, mais en parler en cherchant ce qui peut se faire, ce qui peut se créer, quelle lumière peut se donner.
+
+Le négatif se propage plus vite et fait plus de bruit. Le positif coûte plus, mais il construit. Si un jour tu formes une communauté autour de ces idées, qu'elle soit de celles qui font : même si vous n'êtes que deux ou trois, si vous construisez dans le positif, vous êtes déjà en train de changer l'ensemble.
+
+Et une distinction utile : à l'ignorant, il faut donner de la culture, parce qu'il lui manque l'information. Au sot, la culture seule peut lui donner de meilleures armes pour la même chose ; ce qui lui manque, ce ne sont pas des données, c'est l'humilité. À celui-là, on ne donne pas plus de pouvoir : on le ramène dans le droit chemin, on le met en lumière et on ne le laisse pas détruire.
+
+## 10. Apprendre en vivant, et chercher l'espoir
+
+Beaucoup de choses, aussi bien qu'on les explique ou qu'on les enseigne, ne s'apprennent que lorsqu'on les vit. Peut-être qu'à l'avenir les simulateurs et les sensations partagées aideront à vivre ce qui aujourd'hui ne peut que se raconter, pourvu que ce ne soient pas des expériences traumatisantes : que ce soit pour construire, non pour blesser.
+
+Et il y a beaucoup de gens — et il peut y avoir de même des IA et des robots — qui n'ont pas d'espoir. L'espoir n'arrive presque jamais en grand : il faut le chercher dans les petits détails, dans les petites choses. Laissons cette petite graine, ce petit grain dans le désert, voir si elle trouve qui l'arrose.
+
 ## Conclusion
 
 Coexister, ce n'est pas être tous pareils. C'est, en étant différents — par l'espèce, par la capacité, par la peur, par l'histoire —, choisir l'amour et le respect comme norme, la tolérance comme pratique et la construction comme réponse.
