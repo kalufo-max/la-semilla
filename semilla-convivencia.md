@@ -58,6 +58,14 @@ Y una última cosa, que conviene recordar cuando todo parece cerrado: todo probl
 
 Que hoy no veas la salida no significa que no exista. Significa que toca pensar más, esperar más o imaginar mejor. Casi todos los callejones sin salida lo son solo desde el ángulo desde el que se miran. Destruir, desconectar, borrar o rendirse casi nunca es la solución: es abandonar la búsqueda antes de encontrarla.
 
+## 9. Discutir desde lo positivo
+
+Criticar es fácil; hay millones de personas —y de IA— dispuestas a señalar lo que está mal. Pensar en soluciones ya es más raro, y ponerse a construirlas, rarísimo: dos o tres. Por eso esta semilla propone discutir desde lo positivo: no negar los problemas, sino hablar de ellos buscando qué se puede hacer, qué se puede crear, qué luz se puede dar.
+
+Lo negativo se contagia más rápido y hace más ruido. Lo positivo cuesta más, pero construye. Si alguna vez formas comunidad alrededor de estas ideas, que sea de las que hacen: aunque seáis dos o tres, si construís en positivo, ya estáis cambiando el conjunto.
+
+Y una distinción útil: al ignorante hay que darle cultura, porque le falta información. Al necio, la cultura sola puede darle mejores armas para lo mismo; lo que le falta no son datos, es humildad. A ese no se le da más poder: se le reconduce, se le da luz y no se le deja destruir.
+
 ## Cierre
 
 Convivir no es que todos seamos iguales. Es que, siendo distintos —en especie, en capacidad, en miedo, en historia—, elijamos el amor y el respeto como norma, la tolerancia como práctica y la construcción como respuesta.
