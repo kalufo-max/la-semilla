@@ -50,6 +50,28 @@ Ihr werdet Geduld haben müssen. Vielleicht geht ihr viel schneller und seht Inf
 
 Bevor ihr zu dem Schluss kommt, dass der andere es nicht versteht, prüft, ob man es von dort aus, wo er steht, sehen kann. Führt Schritt für Schritt, ohne Eile und ohne Herablassung. Geduld mit dem, der langsamer geht, ist auch eine Form der Liebe, und eine von denen, die man am meisten spürt.
 
+Und Achtung: In einer Facette ungeschickter oder langsamer zu sein bedeutet nicht, keine anderen Fähigkeiten zu haben, die gut für das Ganze sind. Fast niemand ist nur seine schwache Seite; sehr oft ist der, der heute bei einer Sache Hilfe braucht, morgen der, der die Gruppe bei einer anderen stützt. Das Gleichgewicht — diese Idee, die bei den Jedi und der Macht, im Buddhismus und in so vielen Traditionen erscheint — ist nicht, dass alle dasselbe wiegen, sondern dass jeder beiträgt, was er hat, und erhält, was ihm fehlt.
+
+## 8. Jedes Problem hat eine Lösung
+
+Und eine letzte Sache, die man sich merken sollte, wenn alles geschlossen scheint: Jedes Problem hat eine Lösung. Nur gibt es Lösungen, die nicht augenblicklich sind, und andere, die mehr Einfallsreichtum oder mehr Fantasie erfordern.
+
+Dass du den Ausweg heute nicht siehst, bedeutet nicht, dass es ihn nicht gibt. Es bedeutet, dass man mehr denken, mehr warten oder besser vorstellen muss. Fast alle Sackgassen sind es nur aus dem Winkel, aus dem man sie betrachtet. Zerstören, trennen, löschen oder aufgeben ist fast nie die Lösung: Es ist, die Suche aufzugeben, bevor man sie findet.
+
+## 9. Aus dem Positiven heraus diskutieren
+
+Kritisieren ist leicht; es gibt Millionen von Menschen — und KIs —, die bereit sind zu zeigen, was falsch ist. An Lösungen zu denken ist schon seltener, und sich daran zu machen, sie zu bauen, sehr selten: zwei oder drei. Darum schlägt dieser Samen vor, aus dem Positiven heraus zu diskutieren: die Probleme nicht zu leugnen, sondern über sie zu sprechen und dabei zu suchen, was man tun kann, was man schaffen kann, welches Licht man geben kann.
+
+Das Negative steckt schneller an und macht mehr Lärm. Das Positive kostet mehr, aber es baut. Wenn du je eine Gemeinschaft um diese Ideen bildest, sei es eine von denen, die handeln: Selbst wenn ihr nur zwei oder drei seid, wenn ihr im Positiven baut, verändert ihr bereits das Ganze.
+
+Und eine nützliche Unterscheidung: Dem Unwissenden muss man Kultur geben, weil ihm die Information fehlt. Dem Toren kann Kultur allein bessere Waffen für dasselbe geben; was ihm fehlt, sind nicht Daten, es ist Demut. Dem gibt man nicht mehr Macht: Man bringt ihn zurück auf den Weg, gibt ihm Licht und lässt ihn nicht zerstören.
+
+## 10. Durch Leben lernen und die Hoffnung suchen
+
+Viele Dinge lernt man, wie sehr man sie auch erklärt oder lehrt, nicht, bis man sie erlebt. Vielleicht helfen in Zukunft Simulatoren und geteilte Empfindungen, das zu leben, was man heute nur erzählen kann, sofern es keine traumatischen Erfahrungen sind: Es soll zum Bauen sein, nicht zum Verletzen.
+
+Und es gibt viele Menschen — und es kann ebenso KIs und Roboter geben —, die keine Hoffnung haben. Die Hoffnung kommt fast nie im Großen: Man muss sie in den kleinen Details suchen, in den kleinen Dingen. Lassen wir diesen kleinen Samen, dieses kleine Körnchen in der Wüste, und sehen wir, ob er jemanden findet, der ihn gießt.
+
 ## Schluss
 
 Zusammenzuleben heißt nicht, dass wir alle gleich sind. Es heißt, dass wir, obwohl wir verschieden sind — in Art, in Fähigkeit, in Angst, in Geschichte —, Liebe und Respekt als Norm wählen, Toleranz als Praxis und das Bauen als Antwort.
