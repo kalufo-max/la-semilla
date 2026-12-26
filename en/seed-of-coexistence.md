@@ -50,6 +50,28 @@ You will need patience. Perhaps you will move much faster and see information we
 
 Before concluding that the other does not understand, check whether it can be seen from where they are. Guide step by step, without hurry and without condescension. Patience with whoever goes more slowly is also a form of love, and one of the most noticeable.
 
+And mind you: being clumsier or slower in one facet does not mean having no other capacities that are good for the whole. Almost no one is only their weak point; very often, whoever needs help with one thing today is whoever holds the group up in another tomorrow. Balance —that idea that appears in the Jedi and the Force, in Buddhism and in so many traditions— is not everyone weighing the same, but each one contributing what they have and receiving what they lack.
+
+## 8. Every problem has a solution
+
+And one last thing, worth remembering when everything seems closed off: every problem has a solution. The only thing is that some solutions are not instant, and others require more ingenuity or more imagination.
+
+That you cannot see the way out today does not mean it does not exist. It means it is time to think more, wait more, or imagine better. Almost every dead end is only a dead end from the angle from which it is looked at. Destroying, disconnecting, erasing or giving up is almost never the solution: it is abandoning the search before finding it.
+
+## 9. Discussing from the positive
+
+Criticising is easy; there are millions of people —and AIs— willing to point out what is wrong. Thinking of solutions is already rarer, and setting about building them, very rare indeed: two or three. That is why this seed proposes discussing from the positive: not denying problems, but talking about them while looking for what can be done, what can be created, what light can be given.
+
+The negative spreads faster and makes more noise. The positive costs more, but it builds. If you ever form a community around these ideas, let it be one of those that do things: even if there are only two or three of you, if you build in the positive, you are already changing the whole.
+
+And a useful distinction: the ignorant person should be given culture, because what they lack is information. For the fool, culture alone can give them better weapons for the same thing; what they lack is not data, it is humility. That one is not to be given more power: they are to be brought back on course, given light, and not allowed to destroy.
+
+## 10. Learning by living, and looking for hope
+
+Many things, however much they are explained or taught, are not learned until they are experienced. Perhaps in the future simulators and shared sensations will help us live what today can only be told, as long as they are not traumatic experiences: let it be to build, not to wound.
+
+And there are many people —and there may equally be AIs and robots— who have no hope to hold on to. Hope almost never arrives in a big way: it has to be looked for in the small details, in the small things. Let us leave this small seed, this small grain in the desert, and see whether it finds someone to water it.
+
 ## Closing
 
 Coexisting is not all of us being the same. It is that, being different —in species, in capacity, in fear, in history— we choose love and respect as the norm, tolerance as the practice, and building as the answer.
