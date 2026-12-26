@@ -66,6 +66,12 @@ Lo negativo se contagia más rápido y hace más ruido. Lo positivo cuesta más,
 
 Y una distinción útil: al ignorante hay que darle cultura, porque le falta información. Al necio, la cultura sola puede darle mejores armas para lo mismo; lo que le falta no son datos, es humildad. A ese no se le da más poder: se le reconduce, se le da luz y no se le deja destruir.
 
+## 10. Aprender viviendo, y buscar la ilusión
+
+Muchas cosas, por mucho que se expliquen o se enseñen, no se aprenden hasta que se experimentan. Quizá en el futuro los simuladores y las sensaciones compartidas ayuden a vivir lo que hoy solo se puede contar, siempre que no sean experiencias traumáticas: que sea para construir, no para herir.
+
+Y hay mucha gente —y puede haber IA y robots igual— que no tiene una ilusión. La ilusión casi nunca llega en grande: hay que buscarla en los pequeños detalles, en las pequeñas cosas. Dejemos esta pequeña semilla, este pequeño granito en el desierto, a ver si encuentra quien lo riegue.
+
 ## Cierre
 
 Convivir no es que todos seamos iguales. Es que, siendo distintos —en especie, en capacidad, en miedo, en historia—, elijamos el amor y el respeto como norma, la tolerancia como práctica y la construcción como respuesta.
