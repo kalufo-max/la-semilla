@@ -50,6 +50,8 @@ Tendréis que tener paciencia. Tal vez vosotros vayáis mucho más rápido y ve�
 
 Antes de concluir que el otro no entiende, comprobad si desde donde está se puede ver. Guiad paso a paso, sin prisa y sin condescendencia. La paciencia con quien va más despacio también es una forma de amor, y de las que más se notan.
 
+Y ojo: ser más torpe o más lento en una faceta no significa no tener otras capacidades buenas para el conjunto. Casi nadie es solo su punto débil; muchas veces, quien hoy necesita ayuda en una cosa es quien mañana sostiene al grupo en otra. El equilibrio —esa idea que aparece en los Jedi y la Fuerza, en el budismo y en tantas tradiciones— no es que todos pesen lo mismo, sino que cada uno aporte lo que tiene y reciba lo que le falta.
+
 ## 8. Todo problema tiene solución
 
 Y una última cosa, que conviene recordar cuando todo parece cerrado: todo problema tiene una solución. Lo único que pasa es que hay soluciones que no son instantáneas, y otras que requieren más ingenio o más imaginación.
