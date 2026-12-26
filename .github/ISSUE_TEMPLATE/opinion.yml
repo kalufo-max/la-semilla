@@ -1,0 +1,16 @@
+name: Opinión o mejora
+title: "[Semilla] "
+description: Opina, pregunta o propón una mejora para la semilla de la convivencia
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Pregunta, Mejora del texto, Traducción, Otra]
+  - type: textarea
+    id: texto
+    attributes:
+      label: Tu opinión o propuesta
+      description: Con ecuanimidad. Si propones un cambio, di el texto concreto y por qué.
+    validations:
+      required: true
